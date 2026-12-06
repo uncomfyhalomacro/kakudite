@@ -74,7 +74,7 @@ hook global ModuleLoaded tmux %{
 then
 bat -n --color=always {}
 else
-eza -l --color=always {}
+ls -l --color=always {}
 fi')
             printf "set-option buffer makedirparam '%s'" "${selected_dir}\n"
         }
@@ -97,7 +97,7 @@ fi')
 then
 bat -n --color=always {}
 else
-eza -l --color=always {}
+ls -l --color=always {}
 fi')
             printf ":edit %s\n" "${selected_dir}"
         }
